@@ -5,7 +5,7 @@
 </a>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=B.Tech+CSE+(AI%2FML)+%40+Mirai+School+of+Technology;Open-source+contributor+to+CNCF+projects;C%2B%2B+%C2%B7+Python+%C2%B7+JavaScript+%C2%B7+React+%C2%B7+Node.js;Building+AI%2FML+projects+with+RAG;Contributing+to+Kubescape%2C+Meshery+%26+Kyverno" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=B.Tech+CSE+(AI%2FML)+%40+Mirai+School+of+Technology;Open-source+contributor+to+CNCF+projects;C%2B%2B+%C2%B7+Python+%C2%B7+JavaScript+%C2%B7+React+%C2%B7+Node.js;Building+full-stack+apps+with+React+%26+Node;Contributing+to+Kubescape%2C+Meshery+%26+Kyverno" alt="Typing SVG" />
 </a>
 
 <a href="https://www.linkedin.com/in/kavya-srivastava-345538381"><img src="https://img.shields.io/badge/LinkedIn-Kavya%20Srivastava-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -22,7 +22,6 @@
 - 🧩 Open-source contributor to CNCF projects — **Kubescape**, **Meshery**, **Kyverno**, **OpenFGA**, **Helm**, **cert-manager**
 - 🛠️ **15 merged pull requests** so far, mostly Kubernetes security, policy and observability tooling
 - 🔍 Recent upstream work: anonymizer path handling, report crypto, admission logging and reconnect backoff fixes
-- 🤖 Building AI/ML projects — **Designs Law Assistant**, a RAG system that answers from a legal manual and cites the exact pages
 - 🚧 Also building **Kirana Desk**
 - 💻 Writing **Go** upstream, **JavaScript / Python** in my own projects
 
