@@ -4,13 +4,13 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Kavya%20Srivastava&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=B.Tech%20CSE%20(AI%2FML)%20%C2%B7%20Mirai%20School%20of%20Technology&descAlignY=58&descSize=18" alt="Kavya Srivastava — B.Tech CSE (AI/ML), Mirai School of Technology" />
 </a>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A8E6CF&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;Software+Developer;B.Tech+CSE+(AI%2FML)+%40+Mirai+School+of+Technology;Open-source+contributor+to+CNCF+projects;C%2B%2B+%C2%B7+Python+%C2%B7+JavaScript+%C2%B7+React+%C2%B7+Node.js;Contributing+to+Kubescape%2C+Meshery+%26+Kyverno" alt="Typing SVG" />
+<a href="https://www.linkedin.com/in/kavya-srivastava-345538381">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A8E6CF&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;Software+Developer;B.Tech+CSE+(AI%2FML)+%40+Mirai+School+of+Technology;Open-source+contributor+to+CNCF+projects;C%2B%2B+%C2%B7+Python+%C2%B7+JavaScript+%C2%B7+React+%C2%B7+Node.js;Contributing+to+Kubescape%2C+Meshery+%26+Kyverno" alt="Full-Stack Developer · Software Developer · B.Tech CSE (AI/ML) at Mirai School of Technology" />
 </a>
 
 <a href="https://www.linkedin.com/in/kavya-srivastava-345538381"><img src="https://img.shields.io/badge/LinkedIn-Kavya%20Srivastava-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<img src="https://img.shields.io/badge/Mirai%20School%20of%20Technology-B.Tech%20CSE%20%28AI%2FML%29-0A0A0A?style=for-the-badge&logo=bookstack&logoColor=A8E6CF" alt="Mirai School of Technology" />
-<img src="https://komarev.com/ghpvc/?username=Skavya-06&label=Profile%20views&color=A8E6CF&style=for-the-badge" alt="Profile views" />
+<a href="https://miraisot.com/"><img src="https://img.shields.io/badge/Mirai%20School%20of%20Technology-B.Tech%20CSE%20%28AI%2FML%29-0A0A0A?style=for-the-badge&logo=bookstack&logoColor=A8E6CF" alt="Mirai School of Technology" /></a>
+<a href="https://github.com/Skavya-06"><img src="https://komarev.com/ghpvc/?username=Skavya-06&label=Profile%20views&color=A8E6CF&style=for-the-badge" alt="Profile views" /></a>
 
 </div>
 
@@ -28,9 +28,9 @@
 ### 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,react,nodejs,go&perline=7" alt="Languages and frameworks" />
+  <a href="https://github.com/Skavya-06?tab=repositories"><img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,react,nodejs,go&perline=7" alt="Languages and frameworks" /></a>
   <br />
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,linux,bash&perline=7" alt="Tools and platforms" />
+  <a href="https://github.com/Skavya-06?tab=repositories"><img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,linux,bash&perline=7" alt="Tools and platforms" /></a>
 </p>
 
 ### 🧩 Open-source contributions
