@@ -58,11 +58,11 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Skavya-06&theme=tokyonight" height="165" alt="GitHub stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Skavya-06&theme=tokyonight" height="165" alt="Top languages" />
+  <a href="https://github.com/Skavya-06"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Skavya-06&theme=tokyonight" height="165" alt="GitHub stats" /></a>
+  <a href="https://github.com/Skavya-06"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Skavya-06&theme=tokyonight" height="165" alt="Top languages" /></a>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Skavya-06&theme=tokyonight&hide_border=true" height="150" alt="GitHub streak" />
+  <a href="https://github.com/Skavya-06"><img src="https://streak-stats.demolab.com/?user=Skavya-06&theme=tokyonight&hide_border=true" height="150" alt="GitHub streak" /></a>
 </p>
 
 ### 🤝 Connect
@@ -72,4 +72,4 @@
   <a href="https://github.com/Skavya-06"><img src="https://img.shields.io/badge/GitHub-Skavya--06-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="Footer" />
+<a href="https://github.com/Skavya-06"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="Footer" /></a>
