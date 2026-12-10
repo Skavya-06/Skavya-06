@@ -23,7 +23,7 @@
 - 🛠️ **15 merged pull requests** so far, mostly Kubernetes security, policy and observability tooling
 - 🔍 Recent upstream work: anonymizer path handling, report crypto, admission logging and reconnect backoff fixes
 - 🤖 Building AI/ML projects — **Designs Law Assistant**, a RAG system that answers from a legal manual and cites the exact pages
-- 🚧 Also building **Kirana Desk** and **Rentique**
+- 🚧 Also building **Kirana Desk**
 - 💻 Writing **Go** upstream, **JavaScript / Python** in my own projects
 
 ### 🛠️ Tech stack
@@ -52,13 +52,11 @@
 
 | Project | What it is | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **[Rentique](https://github.com/Skavya-06/Rentique)** | Rental wardrobe for designer Indian wear & jewellery — catalog, rentals, payments, wallet-held security deposits and an image-based condition lifecycle | React · Express · MongoDB Atlas · Cloudinary | [Live](https://rentique-three.vercel.app) |
 | **[Lost & Found Management System](https://github.com/Skavya-06/lost-and-found)** | Full-stack platform to report and manage lost/found items, with JWT auth and admin / user roles | React · Vite · Express · MongoDB | [Live](https://lost-and-found-six.vercel.app) |
-| **[Designs Law Assistant](https://github.com/Skavya-06/designs-law-assistant)** | RAG question-answering over the CGPDTM Manual of Designs Practice & Procedure, with source excerpts and page references | Python · Streamlit · ChromaDB · Gemini | — |
-| **[Recipe Finder](https://github.com/Skavya-06/ps2-recipe_finder)** | Search dishes and browse full recipes — ingredients, steps and related cooking videos via TheMealDB | JavaScript · TheMealDB API | [Live](https://ps2-recipefinder.vercel.app) |
 
-<!-- Kirana Desk and Rentique: add a row above once the repos are published, e.g.
+<!-- Kirana Desk: add a row above once the repo is published, e.g.
 | **[Kirana Desk](https://github.com/Skavya-06/kirana-desk)** | ... | ... | — |
-| **[Rentique](https://github.com/Skavya-06/rentique)** | ... | ... | — |
 -->
 
 ### 📊 GitHub stats
