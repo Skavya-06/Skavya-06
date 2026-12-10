@@ -5,12 +5,12 @@
 </a>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;Software+Developer;B.Tech+CSE+(AI%2FML)+%40+Mirai+School+of+Technology;Open-source+contributor+to+CNCF+projects;C%2B%2B+%C2%B7+Python+%C2%B7+JavaScript+%C2%B7+React+%C2%B7+Node.js;Contributing+to+Kubescape%2C+Meshery+%26+Kyverno" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A8E6CF&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;Software+Developer;B.Tech+CSE+(AI%2FML)+%40+Mirai+School+of+Technology;Open-source+contributor+to+CNCF+projects;C%2B%2B+%C2%B7+Python+%C2%B7+JavaScript+%C2%B7+React+%C2%B7+Node.js;Contributing+to+Kubescape%2C+Meshery+%26+Kyverno" alt="Typing SVG" />
 </a>
 
 <a href="https://www.linkedin.com/in/kavya-srivastava-345538381"><img src="https://img.shields.io/badge/LinkedIn-Kavya%20Srivastava-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<img src="https://img.shields.io/badge/Mirai%20School%20of%20Technology-B.Tech%20CSE%20%28AI%2FML%29-0A0A0A?style=for-the-badge&logo=bookstack&logoColor=36BCF7" alt="Mirai School of Technology" />
-<img src="https://komarev.com/ghpvc/?username=Skavya-06&label=Profile%20views&color=36BCF7&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/badge/Mirai%20School%20of%20Technology-B.Tech%20CSE%20%28AI%2FML%29-0A0A0A?style=for-the-badge&logo=bookstack&logoColor=A8E6CF" alt="Mirai School of Technology" />
+<img src="https://komarev.com/ghpvc/?username=Skavya-06&label=Profile%20views&color=A8E6CF&style=for-the-badge" alt="Profile views" />
 
 </div>
 
@@ -23,7 +23,6 @@
 - 🧩 Open-source contributor to CNCF projects — **Kubescape**, **Meshery**, **Kyverno**, **OpenFGA**, **Helm**, **cert-manager**
 - 🛠️ **15 merged pull requests** so far, mostly Kubernetes security, policy and observability tooling
 - 🔍 Recent upstream work: anonymizer path handling, report crypto, admission logging and reconnect backoff fixes
-- 🚧 Also building **Kirana Desk**
 - 💻 Writing **Go** upstream, **JavaScript / Python** in my own projects
 
 ### 🛠️ Tech stack
@@ -53,11 +52,8 @@
 | Project | What it is | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **[Rentique](https://github.com/Skavya-06/Rentique)** | Rental wardrobe for designer Indian wear & jewellery — catalog, rentals, payments, wallet-held security deposits and an image-based condition lifecycle | React · Express · MongoDB Atlas · Cloudinary | [Live](https://rentique-three.vercel.app) |
+| **[Kirana Desk](https://github.com/Skavya-06/kirana-desk)** | Inventory and order management dashboard for a kirana shop — product CRUD, low-stock alerts, orders that deduct stock automatically, and sales trend charts | Node.js · Express · MongoDB · EJS · Chart.js | [Live](https://web-assignment-indol.vercel.app/login) |
 | **[Lost & Found Management System](https://github.com/Skavya-06/lost-and-found)** | Full-stack platform to report and manage lost/found items, with JWT auth and admin / user roles | React · Vite · Express · MongoDB | [Live](https://lost-and-found-six.vercel.app) |
-
-<!-- Kirana Desk: add a row above once the repo is published, e.g.
-| **[Kirana Desk](https://github.com/Skavya-06/kirana-desk)** | ... | ... | — |
--->
 
 ### 📊 GitHub stats
 
